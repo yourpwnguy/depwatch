@@ -166,7 +166,7 @@ depwatch monitor       Continuously monitor packages on an interval
 | `scan` | `--ecosystem` | Restrict scan to one ecosystem (npm, pypi, crates) |
 | `scan` | `--format` | Output format: `human` or `json` |
 | `monitor` | `--interval` | Scan interval (minimum 30s, default 1h) |
-| `ci` | -- | Exits non-zero when any entry meets `block_ci` threshold |
+| `ci` | -- | Exits 2 on policy breach, 3 on incomplete scan |
 | all | `-c, --config` | Config file path |
 
 ### CI Integration
@@ -176,7 +176,7 @@ depwatch monitor       Continuously monitor packages on an interval
   run: depwatch ci
 ```
 
-`depwatch ci` runs a full scan and exits with code 2 when any collision meets the `block_ci` threshold.
+`depwatch ci` runs a full scan and exits with code 2 when any collision meets the `block_ci` threshold. If any lookup fails, it exits with code 3 instead of passing: an incomplete scan means some packages were never checked, so the gate fails closed rather than treating unknown as safe.
 
 ## How It Works
 
