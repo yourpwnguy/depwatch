@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="depwatch-title">
+  <title id="depwatch-title">depwatch</title>
+  <!-- open package, back wall -->
+  <rect x="24" y="40" width="80" height="66" rx="14" fill="#1F5664"/>
+  <!-- cat ears -->
+  <path fill="#FFD66B" d="M42 52 C42 40 43.5 32 45.5 26 C46.3 24 48.6 24 49.4 26 C53 34 58 42 64 48 C70 42 75 34 78.6 26 C79.4 24 81.7 24 82.5 26 C84.5 32 86 40 86 52 Z"/>
+  <!-- cat head -->
+  <rect x="42" y="34" width="44" height="36" rx="14" fill="#FFD66B"/>
+  <!-- inner ears -->
+  <path fill="#FF9EB5" d="M49 38 C49 33 49.6 29 50.5 26.5 C51.1 25.4 52.3 25.4 52.8 26.6 C54.6 30 56.6 34 58.6 38 Z"/>
+  <path fill="#FF9EB5" d="M79 38 C79 33 78.4 29 77.5 26.5 C76.9 25.4 75.7 25.4 75.2 26.6 C73.4 30 71.4 34 69.4 38 Z"/>
+  <!-- eyes -->
+  <ellipse cx="55" cy="46" rx="4" ry="5.4" fill="#1B252B"/>
+  <ellipse cx="73" cy="46" rx="4" ry="5.4" fill="#1B252B"/>
+  <!-- front of the package -->
+  <rect x="24" y="60" width="80" height="46" rx="14" fill="#2A6F7F"/>
+  <!-- shipping label -->
+  <rect x="34" y="80" width="16" height="11" rx="3" fill="#4FA0B0"/>
+</svg>

@@ -1,6 +1,6 @@
-<!-- <p align="center"> -->
-<!--   <img src="https://raw.githubusercontent.com/yourpwnguy/depwatch/main/assets/doki.png" width="100"> -->
-<!-- </p> -->
+<p align="center">
+  <img src="assets/logo.svg" width="100" alt="depwatch logo">
+</p>
 
 <h1 align="center">depwatch</h1>
 
